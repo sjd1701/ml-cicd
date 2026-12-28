@@ -1,0 +1,1 @@
+![ML CI](https://github.com/sjd1701/ml-cicd/actions/workflows/ml-ci.yml/badge.svg)
